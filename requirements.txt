@@ -1,0 +1,12 @@
+streamlit
+requests
+pandas
+pydeck
+altair
+transformers
+torch
+sentencepiece
+SpeechRecognition
+pyaudio
+pvporcupine
+netCDF4
